@@ -1,3 +1,3 @@
 namespace CleanDesignBrain.Domain.Events;
 
-public record BecomeHungry();
+public record BecomeHungry;
